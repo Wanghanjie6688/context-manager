@@ -1,0 +1,49 @@
+project: "demo-project"
+context: "Demo context for handoff testing."
+current_state:
+  active_task: "Prepare archive test session 2"
+  status: "completed"
+  summary: "Second session for archive testing."
+  next_steps:
+    - "Add fuzzy search"
+    - "Review database indexes"
+  blockers:
+    - "Need production query samples"
+  updated_at: "2026-06-14 01:38"
+  source:
+    model: "GPT-5"
+    platform: "Codex"
+recent_sessions:
+  -
+    at: "2026-06-14 01:38"
+    task: "Prepare archive test session 2"
+    status: "completed"
+    summary: "Second session for archive testing."
+    outputs:
+      - "report-2"
+    changed_files: []
+    next_steps: []
+    source:
+      model: "GPT-5"
+      platform: "Codex"
+decisions:
+  -
+    at: "2026-06-14 01:38"
+    decision: "Keep the first version database-only"
+    reason: "Reduce system complexity during early iteration"
+    impact: "Search optimization should focus on SQL and indexes first"
+    source:
+      model: "GPT-5"
+      platform: "Codex"
+todo:
+  -
+    task: "Add fuzzy search"
+    priority: "high"
+    status: "pending"
+    notes: ""
+  -
+    task: "Review index strategy"
+    priority: "high"
+    status: "pending"
+    notes: ""
+milestones: []

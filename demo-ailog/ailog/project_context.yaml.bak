@@ -1,0 +1,30 @@
+project: "demo-ailog-project"
+context: "Demo context for ailog path testing."
+current_state:
+  active_task: "Verify ailog path"
+  status: "completed"
+  summary: "Confirmed that context files are stored under ailog."
+  next_steps:
+    - "Use project root as --root in real projects"
+  blockers: []
+  updated_at: "2026-06-14 02:11"
+  source:
+    model: "GPT-5"
+    platform: "Codex"
+recent_sessions:
+  -
+    at: "2026-06-14 02:11"
+    task: "Verify ailog path"
+    status: "completed"
+    summary: "Confirmed that context files are stored under ailog."
+    outputs:
+      - "ailog path verification"
+    changed_files: []
+    next_steps:
+      - "Use project root as --root in real projects"
+    source:
+      model: "GPT-5"
+      platform: "Codex"
+decisions: []
+todo: []
+milestones: []
