@@ -1,6 +1,6 @@
 ---
 name: context-manager
-description: Lightweight project context handoff protocol for AI-to-AI continuity. Use when the user asks to read, create, update, save, summarize, restore, or continue project context across model/tool switches; when a project_context.yaml file is present; or when meaningful project work needs durable handoff state such as current progress, recent history, decisions, todos, milestones, or archive summaries. 适用于跨模型/跨工具的项目上下文交接与续作。
+description: "进度管理 — 轻量级项目上下文交接协议。用于跨模型/跨工具读取、创建、更新、保存、总结、恢复或继续项目进度；当存在 project_context.yaml，或需要持久化当前进展、历史记录、关键决策、待办、里程碑、阻塞项时使用。触发词：/进度管理、context read、context update、context archive。"
 ---
 
 # Context Manager
@@ -27,6 +27,7 @@ Strong trigger phrases:
 - `context read`
 - `context update`
 - `context archive`
+- `/进度管理`
 
 Natural language triggers:
 
@@ -37,8 +38,9 @@ Natural language triggers:
 - `continue from project_context.yaml`
 - `continue from ailog/project_context.yaml`
 - `archive old context history`
+- `/进度管理`
 
-建议在跨 AI 工具切换时优先使用固定短语。最稳的四句就是：`context init`、`context read`、`context update`、`context archive`。
+建议在跨 AI 工具切换时优先使用固定短语。最稳的短语是：`/进度管理`、`context init`、`context read`、`context update`、`context archive`。
 
 ## Operating Rules / 运行原则
 

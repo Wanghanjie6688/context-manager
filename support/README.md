@@ -3,6 +3,8 @@
 > Lightweight context handoff protocol for any AI Agent.  
 > 轻量级 AI 项目上下文交接协议，让不同 Agent 通过同一份 `ailog/` 上下文无缝接力。
 
+实际 Codex skill 包位于仓库同级目录 `../context-manager/`；本目录只保留 README、许可证和 demo 等支持资料，不应作为 skill 安装目录。
+
 [中文](#中文) | [English](#english)
 
 ---
@@ -30,6 +32,7 @@
 
 | 时机 | 触发短语 | 作用 |
 |------|----------|------|
+| 通用入口 | `/进度管理` | 进入项目上下文/进度管理模式 |
 | 第一次使用 | `context init` | 初始化 `ailog/project_context.yaml` |
 | 开始工作前 | `context read` | 读取当前项目状态 |
 | 完成有效进展后 | `context update` | 保存本次进展、下一步、决策或待办 |
@@ -40,6 +43,7 @@
 推荐统一使用这 4 个中文关键词：
 
 ```text
+/进度管理
 初始化上下文
 读取上下文
 更新上下文
@@ -50,6 +54,7 @@
 
 | 英文短语 | 中文触发关键词 | 作用 |
 |---------|----------------|------|
+| 通用入口 | `/进度管理` | 进入项目上下文/进度管理模式 |
 | `context init` | `初始化上下文` / `初始化项目上下文` | 创建 `ailog/project_context.yaml` |
 | `context read` | `读取上下文` / `读取项目上下文` / `恢复上下文` | 开始工作前读取当前项目状态 |
 | `context update` | `更新上下文` / `保存进展` / `记录进展` | 完成有效工作后保存本次进展 |
@@ -62,6 +67,7 @@
 把这次进展更新到项目上下文。
 把旧的上下文历史归档一下。
 初始化当前项目的上下文记录。
+/进度管理
 ```
 
 ### Agent 使用方式
@@ -87,7 +93,7 @@ If scripts/update_context.py is available, prefer using it for init/read/update/
 
 ### 在 Codex 中举例
 
-如果在 Codex 中使用，可以把整个 `context-manager` 文件夹放入 Codex skills 目录，或在项目中显式引用：
+如果在 Codex 中使用，可以把实际 skill 文件夹 `context-manager/` 放入 Codex skills 目录，或在项目中显式引用：
 
 ```text
 使用 .trae/skills/context-manager 这个 skill，先执行 context read。
@@ -100,6 +106,7 @@ context init
 context read
 context update
 context archive
+/进度管理
 ```
 
 也可以更自然：

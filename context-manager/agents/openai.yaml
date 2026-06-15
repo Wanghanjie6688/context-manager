@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Manager"
+  short_description: "Project handoff state for AI agents"
+  default_prompt: "Use $context-manager to read or update the project handoff state before continuing work."
